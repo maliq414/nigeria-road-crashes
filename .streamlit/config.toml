@@ -1,0 +1,4 @@
+# Colours for the whole page: a light background with one main colour (teal).
+[theme]
+base = "light"
+primaryColor = "#0F766E"

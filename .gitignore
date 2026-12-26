@@ -1,0 +1,15 @@
+# Python environment and temporary files
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Private settings (never put passwords or keys on GitHub)
+.streamlit/secrets.toml
+.env
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
