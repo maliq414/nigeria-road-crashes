@@ -4,6 +4,8 @@ A one-page dashboard about reported road traffic crashes in Nigeria's 36 states 
 FCT, from Q4 2020 to Q1 2024. It was built for the DeepTech_Ready / 3MTT "Festivity With
 Data" challenge, in the area of Data Analysis and Visualization.
 
+**Live dashboard:** [nigeria-road-crashes.streamlit.app](https://nigeria-road-crashes.streamlit.app)
+
 ## The problem
 
 Between Q4 2020 and Q1 2024, 21,031 people were reported killed on Nigeria's roads.
